@@ -1,5 +1,9 @@
 # LeadSage
 
+[![Demo: three real companies are scored with reasons, an email is drafted with its source, approved, and the audit trail shows every step](docs/images/demo.gif)](https://github.com/Sp-dev5/LeadSage-overview/releases/download/demo-v1/leadsage-demo.mp4)
+
+*68 second demo on three real company websites. Click it for the full-size video. Nothing was sent.*
+
 **Prospect research and first emails for teams that sell to businesses.**
 
 Salespeople spend most of their day reading up on companies, finding the right person and writing "personal" emails one at a time. LeadSage does that work: describe your ideal customer, give it companies, and it researches each one, scores it with reasons, finds who to write to and drafts the emails. A person approves every email before it goes out.
