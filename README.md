@@ -6,19 +6,19 @@
 
 **Prospect research and first emails for teams that sell to businesses.**
 
-Salespeople spend most of their day reading up on companies, finding the right person and writing "personal" emails one at a time. LeadSage does that work: describe your ideal customer, give it companies, and it researches each one, scores it with reasons, finds who to write to and drafts the emails. A person approves every email before it goes out.
+A lot of a salesperson's day goes into reading up on companies, tracking down the right person to email, and writing "personal" notes one at a time. LeadSage takes that over. You tell it the kind of customer you're after and hand it a list of companies; it reads up on each one, scores it and explains the score, works out who to write to, and drafts the emails. Nothing leaves your outbox until a person has read it and said yes.
 
 ![Leads page: three companies scored, one qualify and two disqualify, with fit, contact and the reason each was held back](docs/images/leads.webp)
 
 *The real app on made-up companies.*
 
-## At a glance
+## What it does
 
-- **Finds and researches companies** from open lists, their own websites, job boards and startup news.
-- **Scores each one against your ideal customer** and says why.
-- **Drafts a first email and follow-ups** for the right person at each company.
-- **A person approves every email**, then it sends from their own Gmail. Replies stop the follow-ups, and "not interested" puts the company on a do-not-contact list.
-- **Runs on your laptop** with local models. No paid APIs.
+- Pulls companies from public lists and reads up on each from its website, job boards and startup news.
+- Scores a company against your ideal customer and gives the reasons.
+- Drafts a first email and follow-ups to the right person at each company.
+- Waits for someone to approve each email, then sends it from that person's own Gmail. A reply stops the follow-ups; a "not interested" puts the company on a do-not-contact list.
+- Runs on your laptop with local models. No paid APIs.
 
 **Built with** Python, FastAPI, SQLite and local open-source language models. 870 automated tests run on every change.
 
