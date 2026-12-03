@@ -272,3 +272,8 @@ footer a { color: var(--soft); display: inline-flex; align-items: center; min-he
 .bw-86 { --w: 86%; }
 .hl-ink { color: var(--hl) !important; }
 .wd-34p { width: 34% !important; }
+
+@media (max-width: 1000px) {
+  .pin:not(.tabbed) .stage .scene:nth-child(n+2) { display: none; }
+  .stage { padding: 26px 18px; gap: 20px; }
+}
