@@ -286,7 +286,6 @@ footer a { color: var(--soft); display: inline-flex; align-items: center; min-he
 @media (max-width: 720px) {
   .shot .frame { max-height: 240px; overflow: hidden; padding: 12px 12px 0; }
   .shot .frame img { height: 240px; object-fit: cover; object-position: top; }
-  .proof .list { display: none; }
   .sechead .t { padding: 22px 18px; }
   .sechead .t h2 { font-size: 30px; line-height: 1.15; }
   .nums b { font-size: 44px; }
