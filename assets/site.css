@@ -274,6 +274,11 @@ footer a { color: var(--soft); display: inline-flex; align-items: center; min-he
 .wd-34p { width: 34% !important; }
 
 @media (max-width: 1000px) {
-  .pin:not(.tabbed) .stage .scene:nth-child(n+2) { display: none; }
-  .stage { padding: 26px 18px; gap: 20px; }
+  .pin:not(.tabbed) .stage { display: none; }
+  .rule { display: none; }
+  .steps { border-bottom: 0; }
+}
+@media (max-width: 720px) {
+  .hero .h, .hero .s, .sechead .t, .proof .txt, .proof .demo, .cta .h, .cta .s { padding: 24px 18px; }
+  .cell { padding: 20px 18px; }
 }
