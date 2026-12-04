@@ -42,3 +42,7 @@ It never dropped a lead the person wanted, and it is generous at the top: of the
 ## The code
 
 The code is in a private repository. To read it or see a live run, request access: message [Sp-dev5 on GitHub](https://github.com/Sp-dev5).
+
+## Who built it
+
+Built by Shaivi Prasad. More of my work, and how to reach me: [sp-dev5.github.io](https://sp-dev5.github.io).
