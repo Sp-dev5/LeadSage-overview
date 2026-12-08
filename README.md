@@ -20,24 +20,29 @@ A lot of a salesperson's day goes into reading up on companies, tracking down th
 - Waits for someone to approve each email, then sends it from that person's own Gmail. A reply stops the follow-ups; a "not interested" puts the company on a do-not-contact list.
 - Runs on your laptop with local models. No paid APIs.
 
-**Built with** Python, FastAPI, SQLite and local open-source language models. 870 automated tests run on every change.
+**Built with** Python, FastAPI, SQLite and local open-source language models. 938 automated tests run on every change.
 
 ## Results
 
-**Against a person's labels.** 57 companies labelled by hand before scoring (47 made up, 10 real scored from their websites).
+**Against a person's labels.** The question that costs money is whether a lead is worth a rep's time: qualify or review, against disqualify. Real and made-up companies are reported apart, never added together.
 
-| Question | Precision | Recall | False positives | False negatives |
-|---|---|---|---|---|
-| Worth a rep's time? (qualify or review, against disqualify) | 87% | 100% | 5 of 23 | 0 of 34 |
-| Qualify? | 59% | 76% | 9 | 4 |
+| Set | Exact match | Precision | Recall |
+|---|---|---|---|
+| **50 real companies, labelled blind** | 40 of 50 | 80% | 91% |
+| 10 real companies | 6 of 10 | none labelled disqualify | 100% |
+| 47 made-up companies | 40 of 47 | 100% | 100% |
 
-It never dropped a lead the person wanted, and it is generous at the top: of the 22 it qualified, 8 were labelled review and 1 disqualify. On the 37 companies never used for tuning, 65% match exactly.
+On the 50, it sent a rep 5 companies that should have been dropped and dropped 2 that were wanted. None of the 50 was labelled qualify, so qualify precision cannot be measured there; all 3 it qualified were labelled review.
 
-**A run on 66 real companies** (from the Y Combinator list and Indian startups, read mostly from their own websites): 55 worth contacting (11 qualify, 24 strong fits held back by one rule, 20 to review), 11 disqualified, 29 emails drafted.
+Two caveats. Seven labels were corrected after the output had been seen; against the original labels the exact matches are 38 of 50, 3 of 10 and 39 of 47. And the rules were adjusted after reading results on these sets, so none is a clean held-out test.
+
+Earlier versions of this page showed 87% and 59% on 57 companies taken together. Those came from a single run on older code without the second opinion the app uses, and are withdrawn.
+
+**A run on 66 real companies** (from the Y Combinator list and Indian startups, read mostly from their own websites, scored before December's rule changes): 55 worth contacting (11 qualify, 24 strong fits held back by one rule, 20 to review), 11 disqualified, 29 emails drafted.
 
 **Sending and replies** were tested end to end on real Gmail: an approved email sent, a "not interested" reply found, the company moved to do-not-contact and its follow-ups stopped.
 
-**What this does not show.** No real sales campaign was run, so there are no reply rates or revenue figures. One person labelled the benchmark.
+**What this does not show.** No real sales campaign was run, so there are no reply rates or revenue figures. One person labelled every set, and the same person wrote the rules.
 
 ## The code
 
