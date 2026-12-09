@@ -1,0 +1,40 @@
+# Secrets — never commit real keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Generated evaluation output
+data/eval_results*.csv
+!data/eval_results_labelled_leads_ollama.csv
+!data/eval_results_unseen_leads_ollama.csv
+!data/eval_results_unseen_leads_2_ollama.csv
+!data/eval_results_real_leads_fetched_jobs_ollama.csv
+!data/eval_results_blind_leads_fetched_jobs_second_ollama.csv
+!data/eval_results_real_leads_fetched_jobs_second_ollama.csv
+!data/eval_results_labelled_leads_second_ollama.csv
+!data/eval_results_unseen_leads_second_ollama.csv
+!data/eval_results_unseen_leads_2_second_ollama.csv
+!data/eval_results_blind_leads_baseline_headcount.csv
+!data/eval_results_blind_leads_baseline_keyword.csv
+
+# Fetched web pages (cache for --text fetched)
+data/pages/
+
+# Company logos fetched from their own sites (python -m agent.logos)
+data/logos/
+
+# Sales-hiring results (python -m agent.signals)
+data/signals_results.csv
+
+data/leadsage.db
+data/leadsage.db-wal
+data/leadsage.db-shm
+
+# The seller's own documents for the knowledge base (python -m agent.kb)
+data/kb/
+data/.kb-upload-*

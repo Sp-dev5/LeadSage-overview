@@ -20,7 +20,7 @@ A lot of a salesperson's day goes into reading up on companies, tracking down th
 - Waits for someone to approve each email, then sends it from that person's own Gmail. A reply stops the follow-ups; a "not interested" puts the company on a do-not-contact list.
 - Runs on your laptop with local models. No paid APIs.
 
-**Built with** Python, FastAPI, SQLite and local open-source language models. 938 automated tests run on every change.
+**Built with** Python, FastAPI, SQLite and local open-source language models. 964 automated tests run on every change.
 
 ## Results
 
@@ -46,7 +46,25 @@ Earlier versions of this page showed 87% and 59% on 57 companies taken together.
 
 ## The code
 
-The code is in a private repository. To read it or see a live run, request access: message [Sp-dev5 on GitHub](https://github.com/Sp-dev5).
+This repo holds the scoring, evaluation, research and drafting code, the labelled data, and a test suite. The web app, the sending and reply handling, and the server deployment stay private. Request access if you want to see a live run: message [Sp-dev5 on GitHub](https://github.com/Sp-dev5).
+
+| Folder | What's in it |
+|---|---|
+| `agent/` | Company research, scoring against the ideal customer, quote checking, email drafting, and the benchmark and baseline scripts |
+| `data/` | The ideal customer, the labelled sets, the demo list, and the saved results of every benchmark run |
+| `tests/` | 669 tests that use fake models, so they need no model and no network |
+| `docs/` | [Evaluation](docs/evaluation.md) (method, limits) and [architecture](docs/architecture.md) |
+
+Run the tests with Python 3.12:
+
+```
+pip install -r requirements-dev.txt
+pytest
+```
+
+Running the scorer against real companies needs [Ollama](https://ollama.com) and the models named in `agent/llm.py`. The benchmark (`python -m agent.benchmark`) reads the saved results in `data/` and needs no model.
+
+Licensed under [PolyForm Noncommercial 1.0.0](LICENSE): you can read, run and learn from it, but not use it commercially.
 
 ## Who built it
 

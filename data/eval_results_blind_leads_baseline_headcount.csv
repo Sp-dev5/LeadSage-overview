@@ -1,0 +1,51 @@
+name,my_label,text_source,sales_roles,country,in_region,ollama_verdict,ollama_fit,ollama_grade,ollama_votes,disqualifier,review_flags,rejected_quotes,commit,dirty,icp_hash,scored_at,runs_asked
+BackerKit,disqualify,size column,0,United States,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Luable,disqualify,size column,0,Colombia,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Bulk MRO Industrial Supply,disqualify,size column,0,India,yes,review,,near,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+DreamWorld,disqualify,size column,0,United States,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Demand Curve,disqualify,size column,0,United States,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Ambition,review,size column,0,United States,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Coast,disqualify,size column,0,United States,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Recall.ai,disqualify,size column,0,United States,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Ready Education,review,size column,0,Canada,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+TENDERD,review,size column,0,United Arab Emirates,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Pelago,disqualify,size column,0,United States,no,review,,near,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+"Estimote, Inc.",disqualify,size column,0,Poland,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+QuotaBook,review,size column,0,"Korea, Republic of",no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Forge Automation,disqualify,size column,0,Canada,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Supabase,review,size column,0,United States,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Aella,review,size column,0,Nigeria,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Suger,review,size column,0,United States,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Output Labs,disqualify,size column,0,United States,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Mashgin,review,size column,0,United States,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+RADAR,disqualify,size column,0,United States,no,review,,near,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Stayflexi,review,size column,0,United States,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+LiveFlow,review,size column,0,United States,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Fresh Factory,disqualify,size column,0,Indonesia,yes,review,,near,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Superorder,disqualify,size column,0,United States,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+RocketSDR,disqualify,size column,0,India,yes,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+CrediBook,review,size column,0,Indonesia,yes,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+GoLorry,disqualify,size column,0,India,yes,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+EasyPost,review,size column,0,United States,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Protocol Labs,disqualify,size column,0,United States,no,review,,near,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+SkydropX,review,size column,0,Mexico,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Zeplin,review,size column,0,United States,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Gemnote,disqualify,size column,0,United States,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+WhiteLab Genomics,disqualify,size column,0,France,no,review,,near,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Lucid Bots,disqualify,size column,0,United States,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Unravel Carbon,disqualify,size column,0,Singapore,yes,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Mintlify,review,size column,0,United States,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Bujeti,disqualify,size column,0,France,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Tempo,disqualify,size column,0,United States,no,review,,near,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+SigNoz,disqualify,size column,0,United States,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Poll Everywhere,review,size column,0,United States,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+CocuSocial,disqualify,size column,0,Canada,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Solve Intelligence,review,size column,0,United Kingdom,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Wyvern,disqualify,size column,0,Canada,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Submittable,review,size column,0,United States,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Nomod,review,size column,0,United Arab Emirates,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Dynamo AI,disqualify,size column,0,United States,no,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+DimOrder,review,size column,0,Hong Kong,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Easol,review,size column,0,United Kingdom,no,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+Nira Energy,disqualify,size column,0,,unknown,disqualify,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1
+FAZZ,review,size column,0,Indonesia,yes,review,,OK,,,,,106e621,false,06a66f3e0a62,2026-12-08,1

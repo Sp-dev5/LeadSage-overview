@@ -1,0 +1,51 @@
+name,my_label,text_source,sales_roles,country,in_region,ollama_verdict,ollama_fit,ollama_grade,ollama_votes,score_industry_match,score_company_size_match,score_buyer_persona_fit,score_pain_match,quote_industry_match,quote_company_size_match,quote_buyer_persona_fit,quote_pain_match,disqualifier,review_flags,rejected_quotes,fact_what_they_sell,fact_offering,fact_customers,fact_sales_motion,fact_sells_sales_tools,fact_non_profit_or_government,commit,dirty,icp_hash,scored_at,runs_asked
+BackerKit,disqualify,typed,0,United States,no,disqualify,20,OK,,5,0,5,5,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Luable,disqualify,fetched,0,Colombia,no,disqualify,20,OK,,2,0,2,2,,,,,,sales motion unknown (needs research),,,unknown,unknown,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Bulk MRO Industrial Supply,disqualify,fetched,0,India,yes,review,70,near,,5,5,2,2,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+DreamWorld,disqualify,fetched,0,United States,no,disqualify,20,OK,,1,0,2,2,,,,,consumer (B2C) product,sales motion unknown (needs research),,,own_software,consumers,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Demand Curve,disqualify,fetched,0,United States,no,disqualify,20,OK,,5,0,5,5,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Ambition,review,fetched,0,United States,no,qualify,100,near,,5,5,5,5,,,,,,,,,own_software,businesses,sales_team_unclear,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Coast,disqualify,fetched,0,United States,no,disqualify,20,OK,,5,0,2,2,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Recall.ai,disqualify,fetched,0,United States,no,disqualify,20,OK,,2,0,2,5,,,,,,sales motion unknown (needs research),,,unknown,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Ready Education,review,fetched,0,Canada,no,review,75,OK,,3,5,2,5,,,,,,sales motion unknown (needs research),,,own_software,mixed,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+TENDERD,review,fetched,0,United Arab Emirates,no,review,85,OK,,5,5,2,5,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Pelago,disqualify,fetched,0,United States,no,disqualify,20,OK,,0,5,2,5,,,,,consumer (B2C) product,sales motion unknown (needs research),,,services,consumers,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+"Estimote, Inc.",disqualify,fetched,0,Poland,no,disqualify,20,OK,,5,0,2,5,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+QuotaBook,review,fetched,0,"Korea, Republic of",no,review,70,OK,,5,5,2,2,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Forge Automation,disqualify,typed,0,Canada,no,disqualify,20,OK,,2,0,2,2,,,,,,sales motion unknown (needs research),,,own_software,unknown,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Supabase,review,fetched,0,United States,no,review,70,OK,,5,5,2,2,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Aella,review,fetched,0,Nigeria,no,review,55,OK,,2,5,2,2,,,,,,sales motion unknown (needs research),,,unknown,unknown,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Suger,review,fetched,0,United States,no,disqualify,20,near,,0,5,5,5,,,,,,sales motion unknown (needs research),,,marketplace,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Output Labs,disqualify,fetched,0,United States,no,disqualify,20,OK,,2,0,2,2,,,,,,sales motion unknown (needs research),,,unknown,unknown,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Mashgin,review,fetched,0,United States,no,disqualify,20,near,,0,5,5,5,,,,,,sales motion unknown (needs research),,,services,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+RADAR,disqualify,fetched,0,United States,no,review,100,near,,5,5,5,5,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Stayflexi,review,typed,0,United States,no,review,55,OK,,2,5,2,2,,,,,,sales motion unknown (needs research),,,unknown,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+LiveFlow,review,fetched,0,United States,no,review,70,OK,,5,5,2,2,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Fresh Factory,disqualify,typed,0,Indonesia,yes,review,70,near,,5,5,2,2,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Superorder,disqualify,fetched,0,United States,no,disqualify,20,OK,,2,0,2,5,,,,,,sales motion unknown (needs research),,,unknown,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+RocketSDR,disqualify,fetched,0,India,yes,disqualify,20,OK,,2,0,5,5,,,,,,sales motion unknown (needs research),,,unknown,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+CrediBook,review,fetched,0,Indonesia,yes,review,55,OK,,2,5,2,2,,,,,,sales motion unknown (needs research),,,unknown,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+GoLorry,disqualify,fetched,0,India,yes,disqualify,20,OK,,0,0,2,5,,,,,,sales motion unknown (needs research),,,services,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+EasyPost,review,fetched,0,United States,no,review,70,OK,,2,5,2,5,,,,,,sales motion unknown (needs research),,,unknown,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Protocol Labs,disqualify,fetched,0,United States,no,review,70,near,,5,5,2,2,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+SkydropX,review,fetched,0,Mexico,no,review,55,OK,,2,5,2,2,,,,,,sales motion unknown (needs research),,,unknown,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Zeplin,review,fetched,0,United States,no,review,55,OK,,2,5,2,2,,,,,,sales motion unknown (needs research),,,unknown,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Gemnote,disqualify,fetched,0,United States,no,disqualify,20,OK,,5,0,2,5,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+WhiteLab Genomics,disqualify,fetched,0,France,no,review,70,near,,2,5,2,5,,,,,,sales motion unknown (needs research),,,unknown,unknown,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Lucid Bots,disqualify,fetched,0,United States,no,disqualify,20,OK,,0,0,2,5,,,,,,sales motion unknown (needs research),,,services,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Unravel Carbon,disqualify,fetched,0,Singapore,yes,disqualify,20,OK,,5,0,2,5,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Mintlify,review,fetched,0,United States,no,review,70,OK,,5,5,2,2,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Bujeti,disqualify,fetched,0,France,no,disqualify,20,OK,,5,0,2,5,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Tempo,disqualify,fetched,0,United States,no,disqualify,20,OK,,2,5,2,2,,,,,consumer (B2C) product,sales motion unknown (needs research),,,unknown,consumers,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+SigNoz,disqualify,fetched,0,United States,no,disqualify,20,OK,,5,0,2,5,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Poll Everywhere,review,fetched,0,United States,no,review,85,OK,,5,5,2,5,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+CocuSocial,disqualify,typed,0,Canada,no,disqualify,20,OK,,0,0,2,2,,,,,consumer (B2C) product,sales motion unknown (needs research),,,marketplace,consumers,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Solve Intelligence,review,fetched,0,United Kingdom,no,review,55,OK,,2,5,2,2,,,,,,sales motion unknown (needs research),,,unknown,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Wyvern,disqualify,fetched,0,Canada,no,disqualify,20,OK,,2,0,2,2,,,,,,sales motion unknown (needs research),,,unknown,unknown,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Submittable,review,fetched,0,United States,no,review,85,OK,,5,5,2,5,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Nomod,review,fetched,0,United Arab Emirates,no,review,70,OK,,5,5,2,2,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Dynamo AI,disqualify,fetched,0,United States,no,disqualify,20,OK,,5,0,2,5,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+DimOrder,review,fetched,0,Hong Kong,no,review,55,OK,,2,5,2,2,,,,,,sales motion unknown (needs research),,,unknown,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Easol,review,fetched,0,United Kingdom,no,review,100,OK,,5,5,5,5,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
+Nira Energy,disqualify,fetched,0,,unknown,disqualify,20,OK,,5,0,5,2,,,,,possible competitor: sells sales-intelligence or prospecting tools,sales motion unknown (needs research),,,own_software,businesses,unknown,yes,no,106e621,false,06a66f3e0a62,2026-12-08,1
+FAZZ,review,fetched,0,Indonesia,yes,review,70,OK,,5,5,2,2,,,,,,sales motion unknown (needs research),,,own_software,businesses,unknown,no,no,106e621,false,06a66f3e0a62,2026-12-08,1
