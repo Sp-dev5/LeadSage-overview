@@ -25,7 +25,7 @@ On the 50, the scorer sent a rep 5 of the 28 companies the owner would have drop
 The same 50 companies and labels, against two rules that call no model:
 
 - **Headcount only.** Under the ideal customer's minimum headcount (45 here) is disqualify, anything else is review. It never says qualify.
-- **Keyword matching.** The scorer's own maths, gates, rules and cut-offs, with the model's reading replaced by searching the same website text for words. The buyer and problem words come from the ideal customer; a short fixed list covers things like "software" or "consumers". The list was written before the first run and not changed after it. It does not get the job-board roles the scorer gets.
+- **Keyword matching.** The scorer's own maths, gates, rules and cut-offs, with the model's reading replaced by searching the same website text for words. The buyer and problem words come from the ideal customer; a short fixed list covers things like "software" or "consumers". The list was written before the first run and not changed after it. It does not get the job-board roles the scorer gets. Where the text does not say how a company sells, the keyword rule cannot read the sales motion and parks the company at review: this is a deliberate, known gap of word-matching, not a tuning weakness, and closing it is what the model is for.
 
 | On the 50 | Exact match | Precision | Recall |
 |---|---|---|---|
@@ -42,6 +42,27 @@ What this comparison cannot show:
 - **Qualify.** None of the 50 is labelled qualify, so the set cannot test what the models are for: picking out the companies worth writing to first, with a quoted reason.
 - **A fair test of the floor.** The minimum of 45 staff was set after these labels had been seen, which helps all three rows.
 - **Other customers.** The headcount rule only works when the customer's ideal customer states a size range. Where size does not decide, it has nothing to go on.
+
+## Hard-set pre-registration
+
+The comparison above cannot separate the models from the rules: size decides most of the 50 and none is labelled qualify, so a plain headcount rule wins by design. The honest next test is a set where size cannot decide. This block fixes the terms of that test before any company in it has been seen, so the result counts whichever way it falls.
+
+**The set.** 40 real companies, every one 50 to 500 staff so size cannot separate them. 20 drawn at random over that size band, 20 drawn from an outside job-board search for open sales roles, not from the scorer's own job fetcher. The list of 40 is saved before any company is scored. The owner labels all 40 blind, from the same website text and job data the scorer reads.
+
+**Frozen before the first company is sampled:**
+- The scorer is commit `cadb247`. Its scoring files (`agent/score_lead.py`, `agent/llm.py`, `data/icp.json`) are unchanged from there to the commit that adds this block.
+- The keyword rule and its word lists (`agent/baseline.py` and `data/keyword_taxonomy.json`) are commit `60b5e58`. They are not changed after the run.
+- The scorer runs with `--runs 3` and the majority verdict. The two rules run once each, since they call no model and do not vary.
+
+**Win condition.** The scorer beats the keyword rule by 5 or more on exact match over all 40. This is a practical bar, not statistical proof. The wins and losses are reported side by side with the net and a confidence interval, and the sample is called small: a split such as 8 wins to 3 losses is a net of 5 but is still close to a coin flip under a sign test.
+
+**Recall guard.** A win also requires that the scorer's worth-a-rep recall (qualify plus review) is no lower than the better rule's. An exact-match win bought by dropping companies the owner wanted contacted does not count as a win.
+
+**Not a win condition.** Qualify precision and recall are reported for information only. With about 12 qualifies in 40 they cannot be proven.
+
+**What a win would mean.** The keyword rule reuses the scorer's own gates, maths, rules and cut-offs; only the reading of the text differs. So a win means the model's reading beats word-matching inside the same pipeline, not that the model beats rules. The only pure rule is headcount, and once every company is in the size range it decides nothing.
+
+**If the result is within 3 either way.** Report it as about even, and lead with what the rules cannot do at all: a quoted source behind every verdict and a drafted email.
 
 ## Qualify is not measurable on the blind 50
 

@@ -34,6 +34,16 @@ A lot of a salesperson's day goes into reading up on companies, tracking down th
 
 On the 50, it sent a rep 5 companies that should have been dropped and dropped 2 that were wanted. None of the 50 was labelled qualify, so qualify precision cannot be measured there; all 3 it qualified were labelled review.
 
+**Against no model at all.** On the same 50, two rules that use no model match more labels exactly than the scorer, so the models are not shown to add accuracy there.
+
+| On the 50 real companies | Exact match | Precision | Recall |
+|---|---|---|---|
+| Headcount only (under 45 staff is disqualify, else review) | 43 of 50 | 76% | 100% |
+| Keyword matching on the same website text | 42 of 50 | 80% | 91% |
+| The scorer, two local models | 40 of 50 | 80% | 91% |
+
+Size decides most of the 50, so a harder test is written down in advance: 40 real companies of 50 to 500 staff, where the scorer must beat the keyword rule by 5 exact matches. It has not been run yet. Terms are in [evaluation](docs/evaluation.md#hard-set-pre-registration).
+
 Two caveats. Seven labels were corrected after the output had been seen; against the original labels the exact matches are 38 of 50, 3 of 10 and 39 of 47. And the rules were adjusted after reading results on these sets, so none is a clean held-out test.
 
 Earlier versions of this page showed 87% and 59% on 57 companies taken together. Those came from a single run on older code without the second opinion the app uses, and are withdrawn.
