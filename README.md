@@ -20,7 +20,7 @@ A lot of a salesperson's day goes into reading up on companies, tracking down th
 - Waits for someone to approve each email, then sends it from that person's own Gmail. A reply stops the follow-ups; a "not interested" puts the company on a do-not-contact list.
 - Runs on your laptop with local models. No paid APIs.
 
-**Built with** Python, FastAPI, SQLite and local open-source language models. 964 automated tests run on every change.
+**Built with** Python, FastAPI, SQLite and local open-source language models. 968 automated tests run on every change.
 
 ## Results
 
@@ -46,7 +46,7 @@ Size decides most of the 50, so a harder test is written down in advance: 40 rea
 
 Two caveats. Seven labels were corrected after the output had been seen; against the original labels the exact matches are 38 of 50, 3 of 10 and 39 of 47. And the rules were adjusted after reading results on these sets, so none is a clean held-out test.
 
-Earlier versions of this page showed 87% and 59% on 57 companies taken together. Those came from a single run on older code without the second opinion the app uses, and are withdrawn.
+Earlier versions of this page showed 70% and 59% on 57 companies taken together. Those came from a single run on older code without the second opinion the app uses, and are withdrawn.
 
 **A run on 66 real companies** (from the Y Combinator list and Indian startups, read mostly from their own websites, scored before December's rule changes): 55 worth contacting (11 qualify, 24 strong fits held back by one rule, 20 to review), 11 disqualified, 29 emails drafted.
 
