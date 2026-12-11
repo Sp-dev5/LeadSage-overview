@@ -20,7 +20,7 @@ A lot of a salesperson's day goes into reading up on companies, tracking down th
 - Waits for someone to approve each email, then sends it from that person's own Gmail. A reply stops the follow-ups; a "not interested" puts the company on a do-not-contact list.
 - Runs on your laptop with local models. No paid APIs.
 
-**Built with** Python, FastAPI, SQLite and local open-source language models. 968 automated tests run on every change.
+**Built with** Python, FastAPI, SQLite and local open-source language models. The full project has 968 automated tests that run on every pull request; the 669 that need no model are in this repo.
 
 ## Results
 
